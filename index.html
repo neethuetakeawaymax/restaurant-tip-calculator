@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TipEase - Modern Tip Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="landing-page">
+      <main>
+        <section class="hero">
+          <h1>Calculate Tips with Ease</h1>
+          <p>
+            Never struggle with tip calculations again. TipEase makes it simple
+            and quick!
+          </p>
+          <a href="#calculator" class="cta-button">Try It Now</a>
+        </section>
+
+        <section id="features" class="features">
+          <div class="feature">
+            <span class="icon">💯</span>
+            <h2>Accurate Calculations</h2>
+            <p>
+              Get precise tip amounts based on your bill and service quality.
+            </p>
+          </div>
+          <div class="feature">
+            <span class="icon">⭐</span>
+            <h2>Service Quality</h2>
+            <p>Adjust your tip based on the quality of service you received.</p>
+          </div>
+          <div class="feature">
+            <span class="icon">🧮</span>
+            <h2>Easy to Use</h2>
+            <p>Simple interface that anyone can use without any hassle.</p>
+          </div>
+        </section>
+
+        <section id="calculator" class="calculator">
+          <h2>Try Our Tip Calculator</h2>
+          <div class="calculator-container">
+            <div class="input-group">
+              <label for="billAmount">Bill Amount (£)</label>
+              <input
+                type="number"
+                id="billAmount"
+                placeholder="Enter your bill amount"
+              />
+            </div>
+
+            <div class="input-group">
+              <label for="serviceQuality">Service Quality</label>
+              <select id="serviceQuality">
+                <option value="0.2">Excellent - 20%</option>
+                <option value="0.15">Good - 15%</option>
+                <option value="0.1">Okay - 10%</option>
+                <option value="0.05">Poor - 5%</option>
+              </select>
+            </div>
+
+            <button onclick="calculateTip()">Calculate Tip</button>
+
+            <p id="result">Tip Amount: £0.00</p>
+          </div>
+        </section>
+
+        <section id="about" class="about">
+          <h2>About TipEase</h2>
+          <p>
+            TipEase is designed to make tipping easier for everyone. Whether
+            you're dining out, or enjoying any service, our calculator helps you
+            determine the right tip amount quickly and easily.
+          </p>
+        </section>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
